@@ -1,9 +1,11 @@
+#![allow(unexpected_cfgs)]
 #![no_std]
 //! PANOPTIC/NULL x NULL/PATRONAGE
 //! Parse the flesh. Encrypt the mind.
 //! Operations: Read | Fork | Run | Exit
 
 pub mod dksap;
+pub use dksap::{derive_stealth_address, DksapResolver};
 
 use solana_program::{
     account_info::AccountInfo,
@@ -42,5 +44,5 @@ pub fn process_instruction(
 
     // Zéro état. Zéro rétention.Zéro profilage.
     // L'exécution mathématique est validée on-chain et le Noeud s'éteint (Exit).
-    // Ok(())
+    Ok(())
 }
